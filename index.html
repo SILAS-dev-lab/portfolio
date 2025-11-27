@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silas Makau | Tech Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark">
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">Silas<span>Makau</span></div>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- THEME TOGGLE BUTTON -->
+        <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Hi, I'm <span>Silas Makau</span></h1>
+            <h2>Future Tech Innovator | Computer Science Student</h2>
+            <p>
+                I explore how technology can solve real-world problems.
+                Passionate about innovation, software, and using tech to shape a smarter tomorrow.
+            </p>
+            <a href="#contact" class="btn">Get in Touch</a>
+        </div>
+
+        <div class="hero-img">
+            <!-- Replace with your real picture -->
+            <img src="photo.jpg" alt="Silas">
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+
+        <p>
+            My name is <strong>Silas Makau</strong>, a passionate tech enthusiast currently pursuing a
+            <strong>Bachelor of Computer Science at Egerton University</strong>.
+            I believe technology is the bridge to solving future challenges—whether it's automation,
+            artificial intelligence, cybersecurity, or digital transformation in Africa.
+        </p>
+
+        <p>
+            I am driven by curiosity and a desire to build solutions that make life easier.
+            As the world becomes more digital, I am preparing myself to tackle tomorrow’s biggest
+            problems using modern technologies, clean code, smart systems, and innovative ideas.
+        </p>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects">
+        <h2>Featured Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>AI Problem Solver Concept</h3>
+                <p>
+                    A conceptual design for an AI system capable of analyzing real-world problems 
+                    and suggesting optimal tech-based solutions.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Productivity App (Prototype)</h3>
+                <p>
+                    A prototype app aimed at helping university students stay organized with tasks, 
+                    deadlines, and reminders.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    This modern portfolio built to present my work, vision, and future ambitions in tech.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>Feel free to reach out for collaborations, projects, or tech discussions.</p>
+
+        <div class="contact-info">
+            <p><strong>Phone:</strong> +254715582254</p>
+            <p><strong>Instagram:</strong> 
+                <a href="https://instagram.com/its_fade.d" target="_blank">@its_fade.d</a>
+            </p>
+            <p><strong>Email:</strong>makausilas79@gmail.com</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Silas Makau | Built with passion in Kenya</p>
+    </footer>
+
+    <!-- THEME SWITCH SCRIPT -->
+    <script>
+        const body = document.body;
+        const toggleBtn = document.getElementById("themeToggle");
+
+        toggleBtn.addEventListener("click", () => {
+            body.classList.toggle("dark");
+            body.classList.toggle("light");
+
+            // Change icon
+            if (body.classList.contains("light")) {
+                toggleBtn.textContent = "☀️";
+            } else {
+                toggleBtn.textContent = "🌙";
+            }
+        });
+    </script>
+
+</body>
+</html>
